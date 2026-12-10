@@ -4,7 +4,7 @@
 
 <p align="center">
   <img alt="tracks" src="https://img.shields.io/badge/research%20tracks-6-0d1430?style=for-the-badge&labelColor=070b1a&color=a9bdff">
-  <img alt="commits" src="https://img.shields.io/badge/commits%20·%2030%20days-94-0d1430?style=for-the-badge&labelColor=070b1a&color=5eead4">
+  <img alt="commits" src="https://img.shields.io/badge/commits%20·%2030%20days-97-0d1430?style=for-the-badge&labelColor=070b1a&color=5eead4">
   <img alt="scales" src="https://img.shields.io/badge/scales-%C3%85%20%E2%86%92%20m-0d1430?style=for-the-badge&labelColor=070b1a&color=fbbf24">
 </p>
 
@@ -33,10 +33,10 @@
 | Track | Focus | Last update | Commits (30 d) |
 |:--|:--|:--|--:|
 | `T1` | Polymer crystal structure prediction | 8 days ago | 6 |
-| `T2` | Molecular crystal structure prediction | today | 42 |
+| `T2` | Molecular crystal structure prediction | today | 44 |
 | `T3` | Language models for alloy design | yesterday | 25 |
 | `T4` | Thermodynamic (CALPHAD) assessment | yesterday | 9 |
-| `T5` | Machine-learned interatomic potentials | 7 days ago | 3 |
+| `T5` | Machine-learned interatomic potentials | today | 4 |
 | `T6` | Multiscale ICME for light alloys | 8 days ago | 9 |
 
 ## 🛠️ Toolbox
