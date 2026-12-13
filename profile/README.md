@@ -32,12 +32,12 @@
 
 | Track | Focus | Last update | Commits (30 d) |
 |:--|:--|:--|--:|
-| `T1` | Polymer crystal structure prediction | today | 8 |
-| `T2` | Molecular crystal structure prediction | yesterday | 45 |
-| `T3` | Language models for alloy design | yesterday | 26 |
-| `T4` | Thermodynamic (CALPHAD) assessment | today | 11 |
-| `T5` | Machine-learned interatomic potentials | 2 days ago | 4 |
-| `T6` | Multiscale ICME for light alloys | 10 days ago | 9 |
+| `T1` | Polymer crystal structure prediction | yesterday | 8 |
+| `T2` | Molecular crystal structure prediction | 2 days ago | 45 |
+| `T3` | Language models for alloy design | 2 days ago | 26 |
+| `T4` | Thermodynamic (CALPHAD) assessment | yesterday | 11 |
+| `T5` | Machine-learned interatomic potentials | 3 days ago | 4 |
+| `T6` | Multiscale ICME for light alloys | 11 days ago | 9 |
 
 ## 🛠️ Toolbox
 
@@ -58,5 +58,5 @@ Our research code lives in private repositories inside this organization. If you
 our work, please reach out to the team.
 
 <p align="center">
-  <sub>Discovery2Scale · D2S-Labs · profile refreshed 2026-12-11</sub>
+  <sub>Discovery2Scale · D2S-Labs · profile refreshed 2026-12-12</sub>
 </p>
